@@ -1,115 +1,115 @@
 {
   "sets": [
     {
-      "title": "Most Popular",
+      "title": "M\u00e1s populares",
       "list_id": "popular",
       "video_count": 25,
       "thumbnail": "http://ytv2.nossl.revivemii.xyz/dl/trending.jpg",
-      "gdata_url": "http://ytv2.nossl.revivemii.xyz/feeds/api/users/trends/favorites",
+      "gdata_url": "http://yt.davidesya.workers.dev/feeds/api/users/trends/favorites",
       "tab": "featured"
     },
     {
-      "title": "Music",
+      "title": "M\u00fasica",
       "list_id": "music",
       "video_count": 25,
       "thumbnail": "http://ytv2.nossl.revivemii.xyz/dl/music.jpg",
-      "gdata_url": "http://ytv2.nossl.revivemii.xyz/feeds/api/standardfeeds/US/most_popular_Music",
+      "gdata_url": "http://yt.davidesya.workers.dev/feeds/api/standardfeeds/US/most_popular_Music",
       "tab": "featured"
     },
     {
-      "title": "Gaming",
+      "title": "Videojuegos",
       "list_id": "gaming",
       "video_count": 25,
       "thumbnail": "http://ytv2.nossl.revivemii.xyz/dl/gaming.jpg",
-      "gdata_url": "http://ytv2.nossl.revivemii.xyz/feeds/api/standardfeeds/US/most_popular_Games",
+      "gdata_url": "http://yt.davidesya.workers.dev/feeds/api/standardfeeds/US/most_popular_Games",
       "tab": "featured"
     },
     {
-      "title": "Sports",
+      "title": "Deportes",
       "list_id": "sports",
       "video_count": 25,
       "thumbnail": "http://ytv2.nossl.revivemii.xyz/dl/sports.jpg",
-      "gdata_url": "http://ytv2.nossl.revivemii.xyz/feeds/api/standardfeeds/US/most_popular_Sports",
+      "gdata_url": "http://yt.davidesya.workers.dev/feeds/api/standardfeeds/US/most_popular_Sports",
       "tab": "featured"
     },
     {
-      "title": "Film & Animation",
+      "title": "Cine y animaci\u00f3n",
       "list_id": "film_animation",
       "video_count": 25,
       "thumbnail": "http://ytv2.nossl.revivemii.xyz/dl/film_animation.jpg",
-      "gdata_url": "http://ytv2.nossl.revivemii.xyz/feeds/api/standardfeeds/US/most_popular_FilmAnimation",
+      "gdata_url": "http://yt.davidesya.workers.dev/feeds/api/standardfeeds/US/most_popular_FilmAnimation",
       "tab": "featured"
     },
     {
-      "title": "Entertainment",
+      "title": "Entretenimiento",
       "list_id": "entertainment",
       "video_count": 25,
       "thumbnail": "http://ytv2.nossl.revivemii.xyz/dl/entertainment.jpg",
-      "gdata_url": "http://ytv2.nossl.revivemii.xyz/feeds/api/standardfeeds/US/most_popular_Entertainment",
+      "gdata_url": "http://yt.davidesya.workers.dev/feeds/api/standardfeeds/US/most_popular_Entertainment",
       "tab": "featured"
     },
     {
-      "title": "Comedy",
+      "title": "Comedia",
       "list_id": "comedy",
       "video_count": 25,
       "thumbnail": "http://ytv2.nossl.revivemii.xyz/dl/comedy.jpg",
-      "gdata_url": "http://ytv2.nossl.revivemii.xyz/feeds/api/standardfeeds/US/most_popular_Comedy",
+      "gdata_url": "http://yt.davidesya.workers.dev/feeds/api/standardfeeds/US/most_popular_Comedy",
       "tab": "featured"
     },
     {
-      "title": "News & Politics",
+      "title": "Noticias y pol\u00edtica",
       "list_id": "news_politics",
       "video_count": 25,
       "thumbnail": "http://ytv2.nossl.revivemii.xyz/dl/news_politics.jpg",
-      "gdata_url": "http://ytv2.nossl.revivemii.xyz/feeds/api/standardfeeds/US/most_popular_NewsPolitics",
+      "gdata_url": "http://yt.davidesya.workers.dev/feeds/api/standardfeeds/US/most_popular_NewsPolitics",
       "tab": "featured"
     },
     {
-      "title": "People & Blogs",
+      "title": "Gente y blogs",
       "list_id": "people_blogs",
       "video_count": 25,
       "thumbnail": "http://ytv2.nossl.revivemii.xyz/dl/people_blogs.jpg",
-      "gdata_url": "http://ytv2.nossl.revivemii.xyz/feeds/api/standardfeeds/US/most_popular_PeopleBlogs",
+      "gdata_url": "http://yt.davidesya.workers.dev/feeds/api/standardfeeds/US/most_popular_PeopleBlogs",
       "tab": "featured"
     },
     {
-      "title": "Science & Technology",
+      "title": "Ciencia y tecnolog\u00eda",
       "list_id": "science_technology",
       "video_count": 25,
       "thumbnail": "http://ytv2.nossl.revivemii.xyz/dl/science_technology.jpg",
-      "gdata_url": "http://ytv2.nossl.revivemii.xyz/feeds/api/standardfeeds/US/most_popular_ScienceTech",
+      "gdata_url": "http://yt.davidesya.workers.dev/feeds/api/standardfeeds/US/most_popular_ScienceTech",
       "tab": "featured"
     },
     {
-      "title": "Howto & Style",
+      "title": "C\u00f3mo hacer y estilo",
       "list_id": "howto_style",
       "video_count": 25,
       "thumbnail": "http://ytv2.nossl.revivemii.xyz/dl/howto_style.jpg",
-      "gdata_url": "http://ytv2.nossl.revivemii.xyz/feeds/api/standardfeeds/US/most_popular_HowtoStyle",
+      "gdata_url": "http://yt.davidesya.workers.dev/feeds/api/standardfeeds/US/most_popular_HowtoStyle",
       "tab": "featured"
     },
     {
-      "title": "Education",
+      "title": "Educaci\u00f3n",
       "list_id": "education",
       "video_count": 25,
       "thumbnail": "http://ytv2.nossl.revivemii.xyz/dl/education.jpg",
-      "gdata_url": "http://ytv2.nossl.revivemii.xyz/feeds/api/standardfeeds/US/most_popular_Education",
+      "gdata_url": "http://yt.davidesya.workers.dev/feeds/api/standardfeeds/US/most_popular_Education",
       "tab": "featured"
     },
     {
-      "title": "Pets & Animals",
+      "title": "Mascotas y animales",
       "list_id": "pets_animals",
       "video_count": 25,
       "thumbnail": "http://ytv2.nossl.revivemii.xyz/dl/pets_animals.jpg",
-      "gdata_url": "http://ytv2.nossl.revivemii.xyz/feeds/api/standardfeeds/US/most_popular_PetsAnimals",
+      "gdata_url": "http://yt.davidesya.workers.dev/feeds/api/standardfeeds/US/most_popular_PetsAnimals",
       "tab": "featured"
     },
     {
-      "title": "YouTube Trends",
+      "title": "Tendencias",
       "list_id": "trends",
       "video_count": 25,
       "thumbnail": "http://ytv2.nossl.revivemii.xyz/dl/trending.jpg",
-      "gdata_url": "http://ytv2.nossl.revivemii.xyz/feeds/api/users/trends/favorites",
+      "gdata_url": "http://yt.davidesya.workers.dev/feeds/api/users/trends/favorites",
       "tab": "featured"
     }
   ]
